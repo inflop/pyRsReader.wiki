@@ -1,4 +1,4 @@
-This program is a very simple application written in Pyhon 2.7.8, using libraries:
+pyRsReader is a very simple application written in Pyhon 2.7.8, using libraries:
 * [pyserial](http://pyserial.sourceforge.net)
 * [PyGTK](http://www.pygtk.org/).  
 
