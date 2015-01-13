@@ -7,6 +7,8 @@ This allows you to run it on all the most popular platforms.
 Available version allows only read data from the serial ports.  
 During closing stores all, last used settings like port, baudrate and autoscroll.
 
+At this time is only available portable installer for Windows platform. You can download it from [here](inflop.pl/pyRsReader_0.0.1_English.paf.exe).
+
 Running on Windows 7  
 ![](http://inflop.pl/pyrsreader.png)
 
